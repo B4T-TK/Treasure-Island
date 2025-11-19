@@ -22,7 +22,7 @@ ____/______/______/______/______/_____"=.o|o_.--""___/______/______/______/____
 ''')
 print("Welcome to Treasure Island.")
 print("Your mission is to find the treasure.")
-choice_1 = input("You're at a cross road. Where do you want to go? \n Type 'left or right': \n ") .lower()
+choice_1 = input("You're at a cross road. Where do you want to go? \n Type 'left' or 'right': \n ") .lower()
 if choice_1 == "right":
     print("You fell into a hole. Game over :( ")
 if choice_1 == "left":
